@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Minha Loja</h1>
+        <p>Encontre seus produtos favoritos!</p>
+
+        <div class="carrinho">
+            Carrinho: <span id="contadorCarrinho">0</span> produtos
+        </div>
+    </header>
+
+    <main>
+
+        <section class="filtros">
+
+            <input type="text" id="busca" placeholder="Pesquisar produtos...">
+
+            <select id="categoria">
+                <option value="Todas">Todas as categorias</option>
+            </select>
+
+            <select id="ordem">
+                <option value="padrao">Ordenar por preço</option>
+                <option value="menor">Menor preço</option>
+                <option value="maior">Maior preço</option>
+            </select>
+
+        </section>
+
+        <p id="quantidadeProdutos"></p>
+
+        <section id="catalogo"></section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
