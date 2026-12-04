@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        input, button {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        .remover {
+            margin-left: 10px;
+            color: red;
+            cursor: pointer;
+        }
+
+        #aviso {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Minha Lista de Tarefas</h1>
+
+    <input type="text" id="tarefa" placeholder="Digite uma tarefa">
+    <button id="adicionar">Adicionar</button>
+
+    <p id="contador">0 tarefas</p>
+
+    <p id="aviso"></p>
+
+    <ul id="lista"></ul>
+
+    <script>
+        const campo = document.getElementById("tarefa");
+        const botao = document.getElementById("adicionar");
+        const lista = document.getElementById("lista");
+        const contador = document.getElementById("contador");
+        const aviso = document.getElementById("aviso");
+
+        function atualizarContador() {
+            const quantidade = lista.children.length;
+
+            contador.textContent =
+                quantidade + (quantidade === 1 ? " tarefa" : " tarefas");
+        }
+
+        botao.addEventListener("click", function() {
+            const texto = campo.value.trim();
+
+            if (texto === "") {
+                aviso.textContent = "Digite uma tarefa antes de adicionar!";
+                return;
+            }
+
+            aviso.textContent = "";
+
+            const novaTarefa = document.createElement("li");
+
+            novaTarefa.textContent = texto;
+
+            const remover = document.createElement("button");
+
+            remover.textContent = "Remover";
+
+            remover.addEventListener("click", function() {
+                novaTarefa.remove();
+                atualizarContador();
+            });
+
+            novaTarefa.appendChild(remover);
+
+            lista.appendChild(novaTarefa);
+
+            campo.value = "";
+            campo.focus();
+
+            atualizarContador();
+        });
+    </script>
+
+</body>
+</html>
