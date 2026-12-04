@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <form id="formulario">
+
+        <h1>Cadastro</h1>
+
+        <div class="campo">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome">
+            <span id="erroNome" class="erro"></span>
+        </div>
+
+        <div class="campo">
+            <label for="email">E-mail:</label>
+            <input type="text" id="email">
+            <span id="erroEmail" class="erro"></span>
+        </div>
+
+        <div class="campo">
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" min="0" max="999" oninput="limitarIdade(this)">
+            <span id="erroIdade" class="erro"></span>
+        </div>
+
+        <div class="campo">
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha">
+            <span id="erroSenha" class="erro"></span>
+        </div>
+
+        <button type="submit">Cadastrar</button>
+
+        <p id="sucesso"></p>
+
+    </form>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+}
+
+input,
+button {
+    padding: 8px;
+    margin: 5px;
+}
+
+li {
+    margin: 10px 0;
+}
+
+.remover {
+    margin-left: 10px;
+    color: red;
+    cursor: pointer;
+}
+
+#aviso {
+    color: red;
+}
