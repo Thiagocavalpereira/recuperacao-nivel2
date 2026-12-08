@@ -13,10 +13,6 @@
     <header>
         <h1>Minha Loja</h1>
         <p>Encontre seus produtos favoritos!</p>
-
-        <div class="carrinho">
-            Carrinho: <span id="contadorCarrinho">0</span> produtos
-        </div>
     </header>
 
     <main>
@@ -42,6 +38,28 @@
         <section id="catalogo"></section>
 
     </main>
+
+    <button id="abrirCarrinho" class="botao-carrinho">
+        🛒
+        <span id="contadorCarrinho">0</span>
+    </button>
+
+    <div id="fundoCarrinho" class="fundo-carrinho"></div>
+
+    <aside id="abaCarrinho" class="aba-carrinho">
+
+        <div class="cabecalho-carrinho">
+            <h2>Meu Carrinho</h2>
+            <button id="fecharCarrinho">✕</button>
+        </div>
+
+        <div id="itensCarrinho"></div>
+
+        <div class="rodape-carrinho">
+            <h3>Total: <span id="totalCarrinho">R$ 0,00</span></h3>
+        </div>
+
+    </aside>
 
     <script src="script.js"></script>
 
